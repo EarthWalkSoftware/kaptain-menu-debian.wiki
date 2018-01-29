@@ -16,13 +16,13 @@ ________
 
 ### Using kaptain-menu-debian
 
-    docker run -v ${HOME}/bin:/userbin \
-               -v ${HOME}/.config/docker:/menu \
+    docker run -e DISPLAY=unix${DISPLAY} \
                -v /etc/localtime:/etc/localtime:ro \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v /tmp/.docker.xauth:/tmp/.docker.xauth \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-               -e DISPLAY=unix${DISPLAY} \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.config/docker:/menu \
                -e KPT_USER=${USER} \
                -e KPT_UID=${UID} \
                -e KPT_HOME=${HOME} \
