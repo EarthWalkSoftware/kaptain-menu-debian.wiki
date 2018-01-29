@@ -10,4 +10,8 @@ The following wiki pages are available:
 - [GitHub Source](https://github.com/EarthWalkSoftware/kaptain-menu-debian)  
 
 _____________________
+External Links:
 
+- [EarthWalkSoftware/kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki)  
+- [Kaptain](http://kaptain.sourceforge.net/)  
+- 
