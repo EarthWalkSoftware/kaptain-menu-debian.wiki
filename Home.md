@@ -4,6 +4,10 @@ The [earthwalksoftware/kaptain-menu-debian](https://hub.docker.com/r/earthwalkso
 ____
 The following wiki pages are available:
 
+- [kaptain-menu-debian](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/kaptain-menu-debian)  
+- [Docker Tags]()  
+- [Docker Images]()  
+- [GitHub Source]()  
 
 _____________________
 
