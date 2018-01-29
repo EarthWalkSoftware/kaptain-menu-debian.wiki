@@ -4,14 +4,11 @@
 
 _____________________
 
-### Kaptain
+### [Kaptain](http://kaptain.sourceforge.net/)  
 
-*Kaptain* is a universal graphical front-end tool for creating dialog-based interfaces for command-line programs, and an *API* for creating a graphical user interface for a command-line program without having to learn a programming language or how to embed a graphical library in an application.
+[Kaptain](http://kaptain.sourceforge.net/) is a universal graphical front-end tool for creating dialog-based interfaces for command-line programs, and an *API* for creating a graphical user interface for a command-line program without having to learn a programming language or how to embed a graphical library in an application.
 
-*EarthWalkSoftware/kaptain-debian* is an implementation of *Kaptain* in a docker image.  For more information refer to
-
-  https://github.com/EarthWalkSoftware/kaptain-menu-debian
-
+*EarthWalkSoftware/kaptain-debian* is an implementation of [Kaptain](http://kaptain.sourceforge.net/) in a docker image.  
 ________
 
 ### Using kaptain-menu-debian
