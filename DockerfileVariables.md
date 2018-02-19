@@ -17,7 +17,7 @@ The following environment variables are defined in the _Dockerfile_ and may be s
     <dd>The name of the menu template file.<br>Defaults to empty.</dd>
 
   <dt>KPT_OPTIONS</dt>
-    <dd>command-line options to pass to the kaptain application.<br>Defaults to run.</dd>
+    <dd>A quoted string containing command-line options to pass to the kaptain application.<br>Defaults to empty.</dd>
 
   <dt>KPT_RUNTYPE</dt>
     <dd>The type of docker command: run, exec, ... .<br>Defaults to run.</dd>
