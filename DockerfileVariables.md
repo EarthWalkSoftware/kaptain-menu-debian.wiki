@@ -31,6 +31,7 @@ The following environment variables are defined in the _Dockerfile_ and may be s
   <dt>KPT_USER</dt>
     <dd>The name of the menu user.<br>Defaults to "kpt".</dd>
 
-</dl>
+</dl>  
 
+____
 
