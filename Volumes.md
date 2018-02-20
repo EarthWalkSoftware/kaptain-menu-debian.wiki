@@ -23,18 +23,15 @@ ____
   <tbody>
     <tr>
       <td>/menu</td>
-      <td>kaptain menu templates and menu scripts to be edited/created.
-      <ul><li>required.</li></ul></td>
+      <td>kaptain menu templates and menu scripts to be edited/created.<ul><li>required.</li></ul></td>
     </tr>
     <tr>
       <td>/dest</td>
-      <td>the created menu script.
-      <ul><li>optional - if not provided, the created menu script will be stored internally in /dest.</li></ul></td>
+      <td>the created menu script.<ul><li>optional - if not provided, the created menu script will be stored internally in /dest.</li></ul></td>
     </tr>
     <tr>
       <td>/userbin</td>
-      <td>executable script samples
-      <ul><li>optional</li></ul></td>
+      <td>executable script samples<ul><li>optional</li></ul></td>
     </tr>
   </tbody>
 </table>
