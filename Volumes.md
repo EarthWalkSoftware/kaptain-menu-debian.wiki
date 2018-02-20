@@ -37,11 +37,18 @@ ____
           <ul>
               <li>optional.</li>
               <li>-v ${HOME}/bin:/dest<br>
-                  maps the bin subdirectory of the user's home directory to /dest internal directory.</li></ul></td>
+                  maps the bin subdirectory of the user's home directory to the /dest internal directory.</li></ul></td>
     </tr>
     <tr>
       <td>/userbin</td>
-      <td>executable script samples<ul><li>optional</li></ul></td>
+      <td>executable script samples.
+          <ul>
+              <li>optional</li>
+              <li>-v ${HOME}/bin:/userbin<br>
+                  maps the bin subdirectory of the user's home directory to the /userbin internal directory.<br>
+                  copies a sample kaptain-menu-debian executable and sample scripts in ${HOME}/bin/kaptain.</li>
+          </ul>
+      </td>
     </tr>
   </tbody>
 </table>
