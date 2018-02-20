@@ -11,42 +11,31 @@ ____
 <table>
   <thead>
     <tr>
-      <th colspan=2>
+      <th colspan=3>
         Volumes
       </th>
     </tr>
     <tr>
       <th>Container Volume</th>
-      <th>Definition</th>
+      <th>External Volume Contents</th>
+      <th>Option</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>/menu</td>
-      <td>
-        The /menu volume maps an external directory containing kaptain menu templates and scripts to be acted upon to the internal volume /menu.
-        <ul>
-         <li>required.</li>
-        </ul>
-      </td>
+      <td>kaptain menu templates and menu scripts to be edited/created.</td>
+      <td>required.</td>
     </tr>
     <tr>
       <td>/dest</td>
-      <td>
-        The /dest volume maps an external directory to store the created menu to the internal volume /dest.  
-        <ul>
-         <li>required.</li>
-        </ul>
-      </td>
+      <td>the created menu script.</td>  
+      <td>optional - if not provided, the created menu script will be stored internally in /dest.</td>
     </tr>
     <tr>
       <td>/userbin</td>
-      <td>
-        The /userbin volume maps an external directory to store executable script files to the internal volume /userbin.  
-        <ul>
-         <li>optional</li>
-        </ul>
-      </td>
+      <td>executable script samples</td>.  
+      <td>optional</td>
     </tr>
   </tbody>
 </table>
