@@ -23,11 +23,21 @@ ____
   <tbody>
     <tr>
       <td>/menu</td>
-      <td>kaptain menu templates and menu scripts to be edited/created.<ul><li>required.</li></ul></td>
+      <td>kaptain menu templates and menu scripts to be edited/created.
+          <ul>
+              <li>required.</li>
+              <li>-v ${HOME}/kaptain/menu:/menu<br>
+                  maps the kaptain/menu subdirectory of the user's home directory to the /menu internal directory.</li>
+          </ul>
+      </td>
     </tr>
     <tr>
       <td>/dest</td>
-      <td>the created menu script.<ul><li>optional - if not provided, the created menu script will be stored internally in /dest.</li></ul></td>
+      <td>the created menu script.
+          <ul>
+              <li>optional.</li>
+              <li>-v ${HOME}/bin:/dest<br>
+                  maps the bin subdirectory of the user's home directory to /dest internal directory.</li></ul></td>
     </tr>
     <tr>
       <td>/userbin</td>
