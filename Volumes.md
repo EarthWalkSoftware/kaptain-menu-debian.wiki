@@ -11,31 +11,30 @@ ____
 <table>
   <thead>
     <tr>
-      <th colspan=3>
+      <th colspan=2>
         Volumes
       </th>
     </tr>
     <tr>
       <th>Container Volume</th>
       <th>External Volume Contents</th>
-      <th>Option</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>/menu</td>
-      <td>kaptain menu templates and menu scripts to be edited/created.</td>
-      <td>required.</td>
+      <td>kaptain menu templates and menu scripts to be edited/created.
+      <ul><li>required.</li></ul></td>
     </tr>
     <tr>
       <td>/dest</td>
-      <td>the created menu script.</td>  
-      <td>optional - if not provided, the created menu script will be stored internally in /dest.</td>
+      <td>the created menu script.
+      <ul><li>optional - if not provided, the created menu script will be stored internally in /dest.</li></ul></td>
     </tr>
     <tr>
       <td>/userbin</td>
-      <td>executable script samples</td>.  
-      <td>optional</td>
+      <td>executable script samples
+      <ul><li>optional</li></ul></td>
     </tr>
   </tbody>
 </table>
