@@ -2,6 +2,7 @@
 ____  
 [Home](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki)  
 - [kaptain-menu-debian](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/kaptain-menu-debian)  
+  + [Framework Environment Variables](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/FrameworkVariables)  
 - [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/Docker-Tags)  
 - [Docker Image](https://hub.docker.com/r/earthwalksoftware/kaptain-menu-debian/)  
 - [GitHub Source](https://github.com/EarthWalkSoftware/kaptain-menu-debian)  
