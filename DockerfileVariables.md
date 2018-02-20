@@ -2,36 +2,56 @@
 ____  
 The following environment variables are defined in the _Dockerfile_ and may be set as indicated either in the _Dockerfile_, or in the **docker run** command.  
 
-<dl>
 
-  <dt>KPT_DEFMENU</dt>
-    <dd>The name of the default menu to use if KPT_MENU is empty. <br>Defaults to "kaptain-template-menu.kpt"</dd>
-
-  <dt>KPT_FILE</dt>
-    <dd>The name of the output file.<br>Defaults to $KPT_MENU.</dd>
-
-  <dt>KPT_HOME</dt>
-    <dd>The menu user's home directory.<br>Defaults to "/home/kpt".</dd>
-
-  <dt>KPT_MENU</dt>
-    <dd>The name of the menu template file.<br>Defaults to empty.</dd>
-
-  <dt>KPT_OPTIONS</dt>
-    <dd>A quoted string containing command-line options to pass to the kaptain application.<br>Defaults to empty.</dd>
-
-  <dt>KPT_RUNTYPE</dt>
-    <dd>The type of docker command: run, exec, ... .<br>Defaults to "run".</dd>
-
-  <dt>KPT_TEST</dt>
-    <dd>Set to 1 to enable kaptain test mode.<br>Defaults to "0".</dd>
-
-  <dt>KPT_UID</dt>
-    <dd>User id of the menu user.<br>Defaults to "1000".</dd>
-
-  <dt>KPT_USER</dt>
-    <dd>The name of the menu user.<br>Defaults to "kpt".</dd>
-
-</dl>  
+<table>
+  <thead>
+    <tr>
+    <th colspan=2>
+      Dockerfile Environment Variables
+    </th>
+    <tr>
+      <th>Variable Name</th>
+      <th>Usage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>KPT_DEFMENU</td>
+      <td>The name of the default menu to use if KPT_MENU is empty. <br><ul><li>Defaults to "kaptain-template-menu.kpt"</ul></td>
+    </tr>
+    <tr>
+      <td>KPT_FILE</td>
+      <td>The name of the output file.<br><ul><li>Defaults to $KPT_MENU.</ul></td>
+    </tr>
+    <tr>
+      <td>KPT_HOME</td>
+      <td>The menu user's home directory.<br><ul><li>Defaults to "/home/kpt".</ul></td>
+    </tr>
+    <tr>
+      <td>KPT_MENU</td>
+      <td>The name of the menu template file.<br><ul><li>Defaults to empty.</ul></td>
+    </tr>
+    <tr>
+      <td>KPT_OPTIONS</td>
+      <td>A quoted string containing command-line options to pass to the kaptain application.<br><ul><li>Defaults to empty.</ul></td>
+    </tr>
+    <tr>
+      <td>KPT_RUNTYPE</td>
+      <td>The type of docker command: run, exec, ... .<br><ul><li>Defaults to "run".</ul></td>
+    </tr>
+    <tr>
+      <td>KPT_TEST</td>
+      <td>Set to 1 to enable kaptain test mode.<br><ul><li>Defaults to "0".</ul></td>
+    </tr>
+    <tr>
+      <td>KPT_UID</td>
+      <td>User id of the menu user.<br><ul><li>Defaults to "1000".</ul></td>
+    </tr>
+    <tr>
+      <td>KPT_USER</td>
+      <td>The name of the menu user.<br><ul><li>Defaults to "kpt".</ul></td>
+    </tr>
+</table>  
 
 ____
 
