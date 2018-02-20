@@ -6,9 +6,10 @@ The following environment variables are defined in the _kaptain-menu_ script and
 <table>
   <thead>
     <tr>
-    <th colspan=2>
-      Dockerfile Environment Variables
-    </th>
+      <th colspan=2>
+        Framework Environment Variables
+      </th>
+    </tr>
     <tr>
       <th>Variable Name</th>
       <th>Usage</th>
@@ -16,12 +17,22 @@ The following environment variables are defined in the _kaptain-menu_ script and
   </thead>
   <tbody>
     <tr>
-      <td>KPT_ARGS (r/o)</td>
-      <td>An array containing the command-line to pass to the kaptain application.</td>
+      <td>KPT_ARGS</td>
+      <td>
+        An array containing the command-line to pass to the kaptain application.
+        <ul>
+         <li>read-only</li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <td>KPT_ARGS (r/o)</td>
-      <td>An array containing the command-line to pass to the kaptain application.</td>
+      <td>KPT_ARGS</td>
+      <td>
+        An array containing the command-line to pass to the kaptain application.
+        <ul>
+         <li>read-only</li>
+        </ul>
+      </td>
     </tr>
   </tbody>
 </table>
