@@ -9,24 +9,18 @@ ____
 **kaptain-menu-debian** exposes the following volumes to connect to external resources:  
 
 <table>
-
   <thead>
-
     <tr>
       <th colspan=2>
         Volumes
       </th>
     </tr>
-
     <tr>
       <th>Container Volume</th>
       <th>Definition</th>
     </tr>
-
   </thead>
-
   <tbody>
-
     <tr>
       <td>/menu</td>
       <td>
@@ -36,7 +30,6 @@ ____
         </ul>
       </td>
     </tr>
-
     <tr>
       <td>/dest</td>
       <td>
@@ -46,7 +39,6 @@ ____
         </ul>
       </td>
     </tr>
-
     <tr>
       <td>/userbin</td>
       <td>
@@ -56,6 +48,5 @@ ____
         </ul>
       </td>
     </tr>
-
   </tbody>
 </table>
