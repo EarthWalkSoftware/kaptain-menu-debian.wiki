@@ -5,6 +5,8 @@ ____
 The following wiki pages are available:
 
 - [kaptain-menu-debian](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/kaptain-menu-debian) - An overview of **EarthWalkSoftware/kaptain-menu-debian**.  
+  + [Dockerfile Environment Variables](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/DockerfileVariables) - Dockerfile environment variables definintions.  
+  + [Framework Environment Variables](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/FrameworkVariables) - Framework environment variables definintions.  
 - [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/Docker-Tags) - Interpreting Docker tags.  
 - [Docker Images](https://hub.docker.com/r/earthwalksoftware/kaptain-menu-debian/) - Pre-built docker images.  
 - [GitHub Source](https://github.com/EarthWalkSoftware/kaptain-menu-debian) - Source for **kaptain-menu-debian**.  
