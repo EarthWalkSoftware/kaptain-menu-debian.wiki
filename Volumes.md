@@ -9,35 +9,53 @@ ____
 **kaptain-menu-debian** exposes the following volumes to connect to external resources:  
 
 <table>
+
   <thead>
+
     <tr>
       <th colspan=2>
-        Framework Environment Variables
+        Volumes
       </th>
     </tr>
+
     <tr>
-      <th>Variable Name</th>
-      <th>Usage</th>
+      <th>Container Volume</th>
+      <th>Definition</th>
     </tr>
+
   </thead>
+
   <tbody>
+
     <tr>
-      <td>KPT_ARGS</td>
+      <td>/menu</td>
       <td>
-        An array containing the command-line to pass to the kaptain application.
+        The /menu volume maps an external directory containing kaptain menu templates and scripts to be acted upon to the internal volume /menu.
         <ul>
-         <li>read-only</li>
+         <li>required.</li>
         </ul>
       </td>
     </tr>
+
     <tr>
-      <td>KPT_ARGS</td>
+      <td>/dest</td>
       <td>
-        An array containing the command-line to pass to the kaptain application.
+        The /dest volume maps an external directory to store the created menu to the internal volume /dest.  
         <ul>
-         <li>read-only</li>
+         <li>required.</li>
         </ul>
       </td>
     </tr>
+
+    <tr>
+      <td>/userbin</td>
+      <td>
+        The /userbin volume maps an external directory to store executable script files to the internal volume /userbin.  
+        <ul>
+         <li>optional</li>
+        </ul>
+      </td>
+    </tr>
+
   </tbody>
 </table>
