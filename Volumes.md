@@ -26,7 +26,8 @@ ____
       <td>kaptain menu templates and menu scripts to be edited/created.
           <ul>
               <li>required.</li>
-              <li>-v ${HOME}/kaptain/menu:/menu<br>
+              <li>For example,
+                     -v ${HOME}/kaptain/menu:/menu<br>
                   maps the kaptain/menu subdirectory of the user's home directory to the /menu internal directory.</li>
           </ul>
       </td>
@@ -36,17 +37,34 @@ ____
       <td>the created menu script.
           <ul>
               <li>optional.</li>
-              <li>-v ${HOME}/bin:/dest<br>
-                  maps the bin subdirectory of the user's home directory to the /dest internal directory.</li></ul></td>
+              <li>For example,
+                    -v ${HOME}/bin:/dest<br>
+                  maps the bin subdirectory of the user's home directory to the /dest internal directory.</li>
+          </ul>
+      </td>
     </tr>
     <tr>
       <td>/userbin</td>
       <td>executable script samples.
           <ul>
-              <li>optional</li>
-              <li>-v ${HOME}/bin:/userbin<br>
-                  maps the bin subdirectory of the user's home directory to the /userbin internal directory.<br>
-                  copies a sample kaptain-menu-debian executable and sample scripts in ${HOME}/bin/kaptain.</li>
+              <li>Optional</li>
+              <li>For example,<br>
+                    -v ${HOME}/bin:/userbin<br>
+                  maps the bin subdirectory of the user's home directory to the /userbin internal directory.</li>
+              <li>Copies a sample kaptain-menu-debian executable in the ${HOME}/bin directory.</li>
+              <li>Creates sample scripts in ${HOME}/bin/kaptain.</li>
+          </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>/etc/localtime</td>
+      <td>Current time-zone information to keep created/edited files synchronized to the docker host time.
+          <ul>
+              <li>Optional</li>
+              <li>For example,<br>
+                    -v /etc/localtime:/etc/localtime:ro<br>
+                  maps the docker host's /etc/localtime subdirectory to the /etc/localtime internal directory.</li>
+              <li>:ro makes it a read-only mapping, ensuring that the docker host's localtime cannot be modified from within the container.</li>
           </ul>
       </td>
     </tr>
