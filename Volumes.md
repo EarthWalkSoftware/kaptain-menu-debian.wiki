@@ -58,13 +58,14 @@ ____
     </tr>
     <tr>
       <td>/etc/localtime</td>
-      <td>Current time-zone information to keep created/edited files synchronized to the docker host time.
+      <td>Current time-zone information from the docker host.
           <ul>
               <li>Optional</li>
               <li>For example,<br>
                     -v /etc/localtime:/etc/localtime:ro<br>
-                  maps the docker host's /etc/localtime subdirectory to the /etc/localtime internal directory.</li>
-              <li>:ro makes it a read-only mapping, ensuring that the docker host's localtime cannot be modified from within the container.</li>
+                  maps the docker host's /etc/localtime subdirectory to the /etc/localtime internal directory;</li>
+              <li>Keeps created/edited timestamp synchronized with the docker host's timestamp;
+              <li>:ro (read-only) ensures the docker host's localtime cannot be modified from within the container.</li>
           </ul>
       </td>
     </tr>
