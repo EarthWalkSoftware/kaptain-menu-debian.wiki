@@ -25,7 +25,7 @@ ____
       <td>/menu</td>
       <td>kaptain menu templates and menu scripts to be edited/created.
           <ul>
-              <li>rRquired.</li>
+              <li>Required.</li>
               <li>For example,<br>
                      -v ${HOME}/kaptain/menu:/menu<br>
                   maps the kaptain/menu subdirectory of the user's home directory to the /menu internal directory.</li>
@@ -34,7 +34,7 @@ ____
     </tr>
     <tr>
       <td>/dest</td>
-      <td>the created menu script.
+      <td>The created menu script.
           <ul>
               <li>Optional.</li>
               <li>For example,<br>
@@ -45,7 +45,7 @@ ____
     </tr>
     <tr>
       <td>/userbin</td>
-      <td>executable script samples.
+      <td>Executable script samples.
           <ul>
               <li>Optional</li>
               <li>For example,<br>
