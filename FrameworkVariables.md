@@ -28,16 +28,12 @@ The following environment variables are defined in the _kaptain-menu_ script and
       </td>
     </tr>
     <tr>
-      <td>KPT_HOME</td>
+      <td>KPT_FILE</td>
       <td>
-        The docker user's home directory.
+        The (internal) path to the menu file in the specified /menu volume.  
         <ul>
-            <li>Read-write</li>
-            <ul>
-                <li>modify in the kaptain-menu-debian docker run command; or</li>
-                <li>modify in the kaptain-menu script.</li>
-            </ul>
-            <li>Defaults to /home/${KPT_USER}.
+            <li>Read-only</li>
+            <li>Value is "/menu/${KPT_MENU}".
         </ul>
       </td>
     </tr>
