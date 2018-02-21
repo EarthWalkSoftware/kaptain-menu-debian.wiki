@@ -28,18 +28,6 @@ The following environment variables are defined in the _kaptain-menu_ script and
       </td>
     </tr>
     <tr>
-      <td>KPT_RUNTYPE</td>
-      <td>
-        The docker command to include in the generated command line.  
-        <ul>
-             <li>Read-write</li>
-             <li>Should be one of 'run', 'exec', 'start', 'stop', or any other valid docker command;</li>
-             <li>Initializes the setting of the 'startcommand' template field;</li>
-             <li>Defaults to 'run'</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
       <td>KPT_HOME</td>
       <td>
         The docker user's home directory.
@@ -50,6 +38,18 @@ The following environment variables are defined in the _kaptain-menu_ script and
                 <li>modify in the kaptain-menu script.</li>
             </ul>
             <li>Defaults to /home/${KPT_USER}.
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>KPT_RUNTYPE</td>
+      <td>
+        The docker command to include in the generated command line.  
+        <ul>
+             <li>Read-write</li>
+             <li>Should be one of 'run', 'exec', 'start', 'stop', or any other valid docker command;</li>
+             <li>Initializes the setting of the 'startcommand' template field;</li>
+             <li>Defaults to 'run'</li>
         </ul>
       </td>
     </tr>
