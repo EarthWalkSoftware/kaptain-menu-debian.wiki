@@ -25,7 +25,7 @@ The following environment variables are defined in the _Dockerfile_ and may be s
     </tr>
     <tr>
       <td>KPT_HOME</td>
-      <td>The menu user's home directory.<br><ul><li>Defaults to "/home/kpt".</ul></td>
+      <td>The menu user's home directory.<br><ul><li>Defaults to "/home/${KPT_USER}".</ul></td>
     </tr>
     <tr>
       <td>KPT_MENU</td>
