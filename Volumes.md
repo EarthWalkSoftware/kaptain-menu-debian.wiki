@@ -25,7 +25,7 @@ ____
       <td>/menu</td>
       <td>kaptain menu templates and menu scripts to be edited/created.
           <ul>
-              <li>required.</li>
+              <li>rRquired.</li>
               <li>For example,<br>
                      -v ${HOME}/kaptain/menu:/menu<br>
                   maps the kaptain/menu subdirectory of the user's home directory to the /menu internal directory.</li>
@@ -36,7 +36,7 @@ ____
       <td>/dest</td>
       <td>the created menu script.
           <ul>
-              <li>optional.</li>
+              <li>Optional.</li>
               <li>For example,<br>
                     -v ${HOME}/bin:/dest<br>
                   maps the bin subdirectory of the user's home directory to the /dest internal directory.</li>
