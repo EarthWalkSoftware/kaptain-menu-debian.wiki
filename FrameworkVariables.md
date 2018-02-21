@@ -36,7 +36,7 @@ The following environment variables are defined in the _kaptain-menu_ script and
                 <li>modify in the kaptain-menu-debian docker run command; or</li>
                 <li>modify in the kaptain-menu script.</li>
             </ul>
-            <li>Initializes the setting of the 'start-command' template field.
+            <li>Initializes the setting of the 'startcommand' template field.
         </ul>
       </td>
     </tr>
