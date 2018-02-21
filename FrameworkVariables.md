@@ -19,21 +19,24 @@ The following environment variables are defined in the _kaptain-menu_ script and
     <tr>
       <td>KPT_ARGS</td>
       <td>
-        An array containing the command-line arguments to be stored as options in the kaptain-menu application.
+        An array containing the command-line arguments to the kaptain application.
         <ul>
              <li>Read-only</li>
+             <li>Initializes the setting of the 'Run-time Arguments' template field.
         </ul>
       </td>
     </tr>
     <tr>
       <td>KPT_RUNTYPE</td>
       <td>
-        The type of docker execution.  One of run, exec, ...
+        The type of docker execution string to be created.  Should be one of exec, run, start, stop (or any docker command).
         <ul>
             <li>Read-write</li>
             <ul>
-                <li>modify in the docker run command; or</li>
-                <li>modify in kaptain-menu script.</li>
+                <li>modify in the kaptain-menu-debian docker run command; or</li>
+                <li>modify in the kaptain-menu script.</li>
+            </ul>
+            <li>Initializes the setting of the 'start-command' template field.
         </ul>
       </td>
     </tr>
