@@ -1,6 +1,6 @@
 [EarthWalk Software Wiki](https://github.com/EarthWalkSoftware/earthwalksoftware.github.io/wiki)  
-____  
 [Home](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki)  
+____  
 - [kaptain-menu-debian](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/kaptain-menu-debian)  
   + [Dockerfile Vars](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/DockerfileVariables)  
   + [Framework Vars](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/FrameworkVariables)  
