@@ -5,6 +5,6 @@ The framework script is a wrapper around the actual menu template, or grammar, s
 
 The framework structure provides 
 - initialization of defined environment variables to provide initial settings for the template;
-- creation and presentation of a start-up script by passing the modified template to the Kaptain interpreter; and
+- creation of a start-up script by passing the modified template to the Kaptain interpreter for presentation and modification; and
 - logic to save the results of the create/edit.
 
