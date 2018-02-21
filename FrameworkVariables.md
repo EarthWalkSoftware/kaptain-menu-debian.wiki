@@ -58,6 +58,16 @@ The following environment variables are defined in the _kaptain-menu_ script and
       </td>
     </tr>
     <tr>
+      <td>KPT_RUNF</td>
+      <td>
+        The (internal) path to the generated command-line script file in the specified /userbin volume.  
+        <ul>
+            <li>Read-only</li>
+            <li>Value is "/userbin/run-${KPT_MENU}".
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td>KPT_RUNTYPE</td>
       <td>
         The docker command to include in the generated command line.  
