@@ -32,8 +32,8 @@ The following environment variables are defined in the _kaptain-menu_ script and
         <ul>
             <li>Read-write</li>
             <ul>
-                <li>Modify in kaptain-menu script;</li>
-                <li>Modify in the docker run command.</li>
+                <li>modify in the docker run command; or</li>
+                <li>modify in kaptain-menu script.</li>
         </ul>
       </td>
     </tr>
