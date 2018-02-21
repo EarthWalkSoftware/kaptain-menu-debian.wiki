@@ -28,12 +28,32 @@ The following environment variables are defined in the _kaptain-menu_ script and
       </td>
     </tr>
     <tr>
+      <td>KPT_DEST</td>
+      <td>
+        The (internal) path to the menu file in the specified /menu volume.  
+        <ul>
+            <li>Read-only</li>
+            <li>Value is "/menu/${KPT_MENU}".
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td>KPT_FILE</td>
       <td>
         The (internal) path to the menu file in the specified /menu volume.  
         <ul>
             <li>Read-only</li>
             <li>Value is "/menu/${KPT_MENU}".
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>KPT_GRAM</td>
+      <td>
+        The (internal) path to the generated menu grammar file in the specified /dest volume.  
+        <ul>
+            <li>Read-only</li>
+            <li>Value is "/dest/${KPT_MENU}.grm".
         </ul>
       </td>
     </tr>
