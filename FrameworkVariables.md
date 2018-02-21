@@ -22,7 +22,8 @@ The following environment variables are defined in the _kaptain-menu_ script and
         An array containing the command-line arguments to the kaptain application.
         <ul>
              <li>Read-only</li>
-             <li>Initializes the setting of the 'Run-time Arguments' template field.
+             <li>Initializes the setting of the 'Run-time Arguments' template field;
+             <li>Defaults to empty.
         </ul>
       </td>
     </tr>
@@ -32,8 +33,9 @@ The following environment variables are defined in the _kaptain-menu_ script and
         The docker command to include in the generated command line.  
         <ul>
              <li>Read-write</li>
-             <li>Should be one of 'run', 'exec', 'start', 'stop', or any other valid docker command;
-             <li>Initializes the setting of the 'startcommand' template field.
+             <li>Should be one of 'run', 'exec', 'start', 'stop', or any other valid docker command;</li>
+             <li>Initializes the setting of the 'startcommand' template field;</li>
+             <li>Defaults to 'run'</li>
         </ul>
       </td>
     </tr>
@@ -47,7 +49,7 @@ The following environment variables are defined in the _kaptain-menu_ script and
                 <li>modify in the kaptain-menu-debian docker run command; or</li>
                 <li>modify in the kaptain-menu script.</li>
             </ul>
-            <li>Initializes the setting of the 'startcommand' template field.
+            <li>Defaults to /home/${KPT_USER}.
         </ul>
       </td>
     </tr>
