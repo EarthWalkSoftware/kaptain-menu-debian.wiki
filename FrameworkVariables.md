@@ -1,6 +1,6 @@
 ## Framework Variables and Definitions  
 
-### Environment Variables  
+### Framework Environment Variables  
 
 The following environment variables are defined in the _kaptain-menu_ script and have the following meanings. 
  Many may be modified (as indicated) either in the _kaptain-menu_ script, or in the **docker run** command.  
@@ -18,17 +18,6 @@ The following environment variables are defined in the _kaptain-menu_ script and
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>KPT_ARGS</td>
-      <td>
-        An array containing the command-line arguments to the kaptain application.
-        <ul>
-             <li>Read-only</li>
-             <li>Initializes the setting of the 'Run-time Arguments' template field;
-             <li>Defaults to empty.
-        </ul>
-      </td>
-    </tr>
     <tr>
       <td>KPT_DEST</td>
       <td>
@@ -66,6 +55,39 @@ The following environment variables are defined in the _kaptain-menu_ script and
         <ul>
             <li>Read-only</li>
             <li>Value is "/userbin/run-${KPT_MENU}".
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>  
+
+____  
+### Template Environment Variables  
+
+The following environment variables are defined in the _kaptain-menu_ script and have the following meanings. 
+ Many may be modified (as indicated) either in the _kaptain-menu_ script, or in the **docker run** command.  
+
+<table>
+  <thead>
+    <tr>
+      <th colspan=2>
+        Template Environment Variables
+      </th>
+    </tr>
+    <tr>
+      <th>Variable Name</th>
+      <th>Usage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>KPT_ARGS</td>
+      <td>
+        An array containing the command-line arguments to the kaptain application.
+        <ul>
+             <li>Read-only</li>
+             <li>Initializes the setting of the 'Run-time Arguments' template field;
+             <li>Defaults to empty.
         </ul>
       </td>
     </tr>
