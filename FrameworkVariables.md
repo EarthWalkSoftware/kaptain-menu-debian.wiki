@@ -19,6 +19,24 @@ The following environment variables are defined in the _kaptain-menu_ script and
   </thead>
   <tbody>
     <tr>
+      <td>kaptain_cmd</td>
+      <td>
+        The result returned from Kaptain after building the command line.  
+        <ul>
+            <li>Read-only</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>kaptain_grammar</td>
+      <td>
+        The template file loaded into memory.  
+        <ul>
+            <li>Read-only</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td>KPT_DEST</td>
       <td>
         The (internal) path to the menu file in the specified /menu volume.  
