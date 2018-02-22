@@ -105,17 +105,6 @@ ____
   </thead>
   <tbody>
     <tr>
-      <td>VOL_XSOCK</td>
-      <td>
-        String containing the x11 XSOCK volume definition.
-        <ul>
-             <li>Read-only</li>
-             <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
-             <li>VOL_XSOCK="${XSOCK}:${XSOCK}".
-        </ul>
-      </td>
-    </tr>
-    <tr>
       <td>VOL_XAUTH</td>
       <td>
         String containing the x11 XAUTH volume definition.  
@@ -123,6 +112,17 @@ ____
             <li>Read-only</li>
             <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
             <li>VOL_XAUTH="${XAUTH}:${XAUTH}".
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>VOL_XSOCK</td>
+      <td>
+        String containing the x11 XSOCK volume definition.
+        <ul>
+             <li>Read-only</li>
+             <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
+             <li>VOL_XSOCK="${XSOCK}:${XSOCK}".
         </ul>
       </td>
     </tr>
@@ -156,16 +156,6 @@ ____
             <li>Read-only</li>
             <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
             <li>VOL_LOCALTIME="/etc/localtime:/etc/localtime:ro".
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>XSOCK</td>
-      <td>
-        The x-socket definition for the command application target x11 server-client interface.  
-        <ul>
-             <li>Read-only</li>
-             <li>Defaults to '/tmp/.X11-unix'</li>
         </ul>
       </td>
     </tr>
