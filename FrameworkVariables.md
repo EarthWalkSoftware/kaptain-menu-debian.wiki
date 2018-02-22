@@ -94,7 +94,7 @@ The following environment variables are defined in the _kaptain-menu_ script and
 
 ____  
 ### Template Volume Definitions  
-The following volume definitions in the _kaptain-menu_ script have the following meanings.  The volume definitions are read-only, which means that they can only be changed in the template script, not in the **Dockerfile** or in the **docker run** command line: 
+The following volumes are defined in the _kaptain-menu_ script.  The volume definitions are read-only, which means that they can only be changed in the template script, not in the **Dockerfile** or in the **docker run** command line. 
 
 <table>
   <thead>
