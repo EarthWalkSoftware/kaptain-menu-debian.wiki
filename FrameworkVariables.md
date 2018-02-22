@@ -1,5 +1,7 @@
-### Framework Environment Variables  
-____  
+## Framework Variables and Definitions  
+
+### Environment Variables  
+
 The following environment variables are defined in the _kaptain-menu_ script and have the following meanings. 
  Many may be modified (as indicated) either in the _kaptain-menu_ script, or in the **docker run** command.  
 
@@ -91,6 +93,8 @@ The following environment variables are defined in the _kaptain-menu_ script and
 </table>  
 
 ____  
+### Template Volume Definitions  
+
 <table>
   <thead>
     <tr>
