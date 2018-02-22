@@ -105,6 +105,39 @@ ____
   </thead>
   <tbody>
     <tr>
+      <td>VOL_LOCALTIME</td>
+      <td>
+        The (internal) path to the generated command-line script file in the specified /userbin volume.  
+        <ul>
+            <li>Read-only</li>
+            <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
+            <li>VOL_LOCALTIME="/etc/localtime:/etc/localtime:ro".
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>VOL_MENU</td>
+      <td>
+        String containing the menu template host volume definition.  
+        <ul>
+            <li>Read-only</li>
+            <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
+            <li>VOL_MENU="${KPT_HOME}/.conf/docker:/menu".
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>VOL_PULSE</td>
+      <td>
+        String containing the Pulse Audio (sound) volume definition.  
+        <ul>
+            <li>Read-only</li>
+            <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
+            <li>VOL_PULSE="/run/user/${KPT_UID}/pulse:/run/pulse".
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td>VOL_XAUTH</td>
       <td>
         String containing the x11 XAUTH volume definition.  
@@ -126,39 +159,6 @@ ____
         </ul>
       </td>
     </tr>
-    <tr>
-      <td>VOL_PULSE</td>
-      <td>
-        String containing the Pulse Audio (sound) volume definition.  
-        <ul>
-            <li>Read-only</li>
-            <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
-            <li>VOL_PULSE="/run/user/${KPT_UID}/pulse:/run/pulse".
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>VOL_MENU</td>
-      <td>
-        String containing the menu template host volume definition.  
-        <ul>
-            <li>Read-only</li>
-            <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
-            <li>VOL_MENU="${KPT_HOME}/.conf/docker:/menu".
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>VOL_LOCALTIME</td>
-      <td>
-        The (internal) path to the generated command-line script file in the specified /userbin volume.  
-        <ul>
-            <li>Read-only</li>
-            <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
-            <li>VOL_LOCALTIME="/etc/localtime:/etc/localtime:ro".
-        </ul>
-      </td>
-    </tr>
   </tbody>
-</table>
-
+</table>  
+____  
