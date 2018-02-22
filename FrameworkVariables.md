@@ -107,7 +107,7 @@ ____
     <tr>
       <td>VOL_LOCALTIME</td>
       <td>
-        The (internal) path to the generated command-line script file in the specified /userbin volume.  
+         String containing the timezone volume definition.  
         <ul>
             <li>Read-only</li>
             <li>Initializes a setting in the 'Container Volume Mappings' (volframe) template field;
