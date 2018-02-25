@@ -114,6 +114,51 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
         &nbsp;
       </td>
     </tr>
+    <tr>
+      <td>TEMPL_HOME</td>
+      <td>
+        A string representing the user's home folder in the docker container.  
+        <ul>
+            <li>Default value: TEMPL_HOME="/root"</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>  
+
+____  
+
+<table>
+  <thead>
+    <tr>
+      <th colspan=2>
+        kaptain-docker Volume Definitions
+      </th>
+    </tr>
+    <tr>
+      <th>Volume Name</th>
+      <th>Mapping</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>VOL_BIN</td>
+      <td>
+        A string representing the /userbin external mapping.  
+        <ul>
+            <li>Default value: VOL_BIN="${KPT_HOME}/bin:/userbin"</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>VOL_DATA</td>
+      <td>
+        A string representing the configuration directory to docker host configuration directory mapping.  
+        <ul>
+            <li>Default value: VOL_DATA="${KPT_HOME}/.config/${TEMPL_NAME}:${TEMPL_HOME}/.config/${TEMPL_NAME}"</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>  
 
