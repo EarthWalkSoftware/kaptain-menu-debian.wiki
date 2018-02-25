@@ -1,9 +1,10 @@
 ## Template Definitions
-This discussion refers to 
 
-### Template Environment Variables  
+The _docker-template-sample.ktd_ contains the template definitions to customize the settings in the _docker-kaptain-sample.kpt_ file.  
+  
+### Template Environment Definitions  
 
-The following environment variables are defined in the _kaptain-docker.ktd_ script and have the following meanings. 
+The following environment variables are defined in the _docker-template-sample.ktd_ script and have the following meanings. 
 
 <table>
   <thead>
@@ -130,7 +131,7 @@ ____
 
 ### Template Volume Definitions  
 
-The following volume mappings are defined in the _kaptain-docker.ktd_ script and have the following meanings:  
+The following volume mappings are defined in the _docker-template-sample.ktd_ script and have the following meanings:  
 
 <table>
   <thead>
@@ -179,7 +180,7 @@ ____
 
 ### Template Device Definitions  
 
-The following device mappings are defined in the _kaptain-docker.ktd_ script and have the following meanings. 
+The following device mappings are defined in the _docker-template-sample.ktd_ script and have the following meanings. 
 
 <table>
   <thead>
