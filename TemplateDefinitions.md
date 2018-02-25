@@ -159,6 +159,15 @@ ____
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>VOL_DOWNLOADS</td>
+      <td>
+        A string representing the download directory to docker host download directory mapping.  
+        <ul>
+            <li>Default value: VOL_DOWNLOADS="${KPT_HOME}/Downloads/docker:${TEMPL_HOME}/Downloads"</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>  
 
