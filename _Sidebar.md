@@ -4,6 +4,7 @@ ____
 - [kaptain-menu-debian](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/kaptain-menu-debian)  
   + [Dockerfile Vars](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/DockerfileVariables)  
   + [Framework Vars](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/FrameworkVariables)  
+  + [Template Vars](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/TemplateDefinitions)  
   + [Volumes](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/Volumes)  
   + [Framework](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/Framework)  
 - [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/Docker-Tags)  
