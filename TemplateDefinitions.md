@@ -27,6 +27,15 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>TEMPL_RTITLE</td>
+      <td>
+        A string containing the title to display for the docker image name, runtype, and options selection.  
+        <ul>
+            <li>Default value: TEMPL_RTITLE="Run the docker container."</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>  
 
