@@ -9,7 +9,7 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
   <thead>
     <tr>
       <th colspan=2>
-        kaptain-docker Environment Variable Definitions
+        Template Environment Definitions
       </th>
     </tr>
     <tr>
@@ -132,7 +132,7 @@ ____
   <thead>
     <tr>
       <th colspan=2>
-        kaptain-docker Volume Definitions
+        Template Volume Definitions
       </th>
     </tr>
     <tr>
@@ -165,6 +165,42 @@ ____
         A string representing the download directory to docker host download directory mapping.  
         <ul>
             <li>Default value: VOL_DOWNLOADS="${KPT_HOME}/Downloads/docker:${TEMPL_HOME}/Downloads"</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>  
+
+____  
+
+<table>
+  <thead>
+    <tr>
+      <th colspan=2>
+        Template Device Definitions
+      </th>
+    </tr>
+    <tr>
+      <th>Device Name</th>
+      <th>Mapping</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TEMPL_DEV0 <br>...<br>TEMPL_DEVn</td>
+      <td>
+        A string mapping available docker host devices to docker container devices.  
+        <ul>
+            <li>Default value: TEMPL_DEVn="${device}:${device}"</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>TEMPL_DEV(n+1)</td>
+      <td>
+        A string mapping the docker host graphics device (/dev/dri) to the docker container graphics device.  
+        <ul>
+            <li>Default value: TEMPL_DEV(n+1)="/dev/dri:/dev/dri"</li>
         </ul>
       </td>
     </tr>
