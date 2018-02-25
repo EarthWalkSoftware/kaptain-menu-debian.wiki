@@ -128,6 +128,10 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
 
 ____  
 
+### Template Volume Definitions  
+
+The following volume mappings are defined in the _kaptain-docker.ktd_ script and have the following meanings:  
+
 <table>
   <thead>
     <tr>
@@ -172,6 +176,10 @@ ____
 </table>  
 
 ____  
+
+### Template Device Definitions  
+
+The following device mappings are defined in the _kaptain-docker.ktd_ script and have the following meanings. 
 
 <table>
   <thead>
