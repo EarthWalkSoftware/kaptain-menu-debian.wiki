@@ -19,11 +19,11 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
   </thead>
   <tbody>
     <tr>
-      <td>kaptain_cmd</td>
+      <td>TEMPL_CTITLE</td>
       <td>
-        The result returned from Kaptain after building the command line.  
+        A string containing the title to display at the top of the page.  
         <ul>
-            <li>Read-only</li>
+            <li>Default value: TEMPL_CTITLE="Configure the docker container."</li>
         </ul>
       </td>
     </tr>
