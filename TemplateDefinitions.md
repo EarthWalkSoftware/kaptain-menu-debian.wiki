@@ -45,6 +45,15 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>TEMPL_UID</td>
+      <td>
+        A string representing the docker container user id.  
+        <ul>
+            <li>Default value: TEMPL_UID="${KPT_UID}"</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>  
 
