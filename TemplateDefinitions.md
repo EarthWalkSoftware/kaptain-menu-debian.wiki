@@ -1,6 +1,6 @@
 ## Template Definitions
 
-The _docker-template-sample.ktd_ contains the template definitions to customize the settings in the _docker-kaptain-sample.kpt_ file.  
+The _docker-template-sample.ktd_ contains the template definitions to customize the settings in the _docker-template-sample.kpt_ file.  
   
 ### Template Environment Definitions  
 
