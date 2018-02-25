@@ -39,7 +39,7 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
     <tr>
       <td>TEMPL_USER</td>
       <td>
-        A string representing the template user name, the name of the user who will run command.  
+        A string representing the docker container user name.  
         <ul>
             <li>Default value: TEMPL_USER="${KPT_USER}"</li>
         </ul>
