@@ -78,7 +78,7 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
       <td>
         A string representing the docker container repository name.  
         <ul>
-            <li>Default value: TEMPL_REPO="earthwalksoftware"</li>
+            <li>Default value: TEMPL_REPO=""</li>
         </ul>
       </td>
     </tr>
