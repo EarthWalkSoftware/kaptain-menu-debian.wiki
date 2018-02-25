@@ -22,17 +22,6 @@ ____
   </thead>
   <tbody>
     <tr>
-      <td>/menu</td>
-      <td>kaptain menu templates and menu scripts to be edited/created.
-          <ul>
-              <li>Required.</li>
-              <li>For example,<br>
-                     -v ${HOME}/kaptain/menu:/menu<br>
-                  maps the kaptain/menu subdirectory of the user's home directory to the /menu internal directory.</li>
-          </ul>
-      </td>
-    </tr>
-    <tr>
       <td>/dest</td>
       <td>The created menu script.
           <ul>
@@ -40,6 +29,28 @@ ____
               <li>For example,<br>
                     -v ${HOME}/bin:/dest<br>
                   maps the bin subdirectory of the user's home directory to the /dest internal directory.</li>
+          </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>/hostdev</td>
+      <td>Docker host /dev to docker container /dev.  Used to map the docker host's /dev, instead of the container's.
+          <ul>
+              <li>Required.</li>
+              <li>For example,<br>
+                     -v /dev:/hostdev<br>
+                  maps the docker host's /dev directory to the /hostdev internal directory.</li>
+          </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>/menu</td>
+      <td>kaptain menu templates and menu scripts to be edited/created.
+          <ul>
+              <li>Required.</li>
+              <li>For example,<br>
+                     -v ${HOME}/kaptain/menu:/menu<br>
+                  maps the kaptain/menu subdirectory of the user's home directory to the /menu internal directory.</li>
           </ul>
       </td>
     </tr>
@@ -54,6 +65,10 @@ ____
               <li>Copies a sample kaptain-menu-debian executable in the ${HOME}/bin directory.</li>
               <li>Creates sample scripts in ${HOME}/bin/kaptain.</li>
           </ul>
+      </td>
+    </tr>
+    <tr>
+      <td colspan=2>&nbsp;</td>
       </td>
     </tr>
     <tr>
