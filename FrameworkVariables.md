@@ -1,6 +1,6 @@
 ## Framework Variables and Definitions  
 
-### Global Framework Environment Variables  
+### Framework Environment Variables  
 
 The following environment variables are defined in the _kaptain-menu_ script and have the following meanings. 
  Many may be modified (as indicated) either in the _kaptain-menu_ script, or in the **docker run** command.  
@@ -9,7 +9,7 @@ The following environment variables are defined in the _kaptain-menu_ script and
   <thead>
     <tr>
       <th colspan=2>
-        Global Framework Environment Variables
+        Framework Environment Variables
       </th>
     </tr>
     <tr>
@@ -76,28 +76,9 @@ The following environment variables are defined in the _kaptain-menu_ script and
         </ul>
       </td>
     </tr>
-  </tbody>
-</table>  
-
-____  
-### Template Framework Environment Variables  
-
-The following environment variables are defined in the _kaptain-menu_ script and have the following meanings. 
- Many may be modified (as indicated) either in the _kaptain-menu_ script, or in the **docker run** command.  
-
-<table>
-  <thead>
     <tr>
-      <th colspan=2>
-        Template Framework Environment Variables
-      </th>
+      <td colspan 2>&nbsp;</td>
     </tr>
-    <tr>
-      <th>Variable Name</th>
-      <th>Usage</th>
-    </tr>
-  </thead>
-  <tbody>
     <tr>
       <td>KPT_ARGS</td>
       <td>
@@ -133,14 +114,13 @@ The following environment variables are defined in the _kaptain-menu_ script and
 </table>  
 
 ____  
-### Template Framework Volume Definitions  
-The following volumes are defined in the _kaptain-menu_ script.  The volume definitions are read-only, which means that they can only be changed in the template script, not in the **Dockerfile** or in the **docker run** command line. 
-
+### Framework Volume Definitions  
+The following volumes are defined in the _kaptain-menu_ script.  
 <table>
   <thead>
     <tr>
       <th colspan=2>
-        Template Framework Volumes
+        Framework Volumes
       </th>
     </tr>
     <tr>
