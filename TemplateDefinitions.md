@@ -65,6 +65,15 @@ The following environment variables are defined in the _kaptain-docker.ktd_ scri
       </td>
     </tr>
     <tr>
+      <td>TEMPL_IMAGE</td>
+      <td>
+        A string representing the docker image name.  
+        <ul>
+            <li>Default value: TEMPL_PCKG="${TEMPL_REPO}/${TEMPL_PCKG}:${TEMPL_VERS}"</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td>TEMPL_PCKG</td>
       <td>
         A string representing the generic name of the package to run.  
