@@ -37,6 +37,9 @@ The following environment variables are defined in the _kaptain-menu_ script and
       </td>
     </tr>
     <tr>
+      <td colspan 2>&nbsp;</td>
+    </tr>
+    <tr>
       <td>KPT_DEST</td>
       <td>
         The (internal) path to the menu file in the specified /menu volume.  
