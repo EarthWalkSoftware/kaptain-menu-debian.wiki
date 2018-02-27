@@ -4,7 +4,7 @@ The **volume** _Dockerfile_ command maps a docker _host volume_ to the docker _c
 
     -v /host-volume:/container-volume  
 
-In the command line above, _-v /container-volume_ maps the host volume */host_volume* to the *container volume /container-volume*.
+The command line above maps the _host_ volume */host_volume* to the _container_ volume _/container-volume_.
 ____
 **kaptain-menu-debian** exposes the following volumes to connect to external resources:  
 
