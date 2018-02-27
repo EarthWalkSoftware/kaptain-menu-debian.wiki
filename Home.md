@@ -8,6 +8,7 @@ The following wiki pages are available:
   + [Dockerfile Environment Variables](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/DockerfileVariables) - Dockerfile environment variables definintions.  
   + [Dockerfile Volumes](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/Volumes) - Dockerfile volumes and their mapping.  
   + [Framework Environment Variables](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/FrameworkVariables) - Framework Variables and Definitions.  
+  + [Template Definitions](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/TemplateDefinitions) - Template Variables and Definitions.  
 
 - [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki/Docker-Tags) - Interpreting Docker tags.  
 - [Docker Images](https://hub.docker.com/r/earthwalksoftware/kaptain-menu-debian/) - Pre-built docker images.  
